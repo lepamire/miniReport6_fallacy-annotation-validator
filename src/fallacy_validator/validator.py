@@ -1,4 +1,3 @@
-
 """Validate annotations for logical fallacy detection."""
 
 ALLOWED_LABELS = {
@@ -31,9 +30,7 @@ def validate_annotation(annotation):
     missing_fields = required_fields - annotation.keys()
 
     if missing_fields:
-        errors.append(
-            "Missing required fields: " + ", ".join(sorted(missing_fields))
-        )
+        errors.append("Missing required fields: " + ", ".join(sorted(missing_fields)))
         return {"valid": False, "errors": errors}
 
     text = annotation["text"]

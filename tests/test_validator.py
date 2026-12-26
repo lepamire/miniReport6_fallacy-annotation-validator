@@ -1,4 +1,3 @@
-
 """Tests for the logical fallacy annotation validator."""
 
 import pytest
